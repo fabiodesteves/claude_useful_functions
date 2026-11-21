@@ -9,7 +9,13 @@ import pandas as pd
 def normalize_column_names(df: pd.DataFrame) -> pd.DataFrame:
     """Return a copy of df with snake_case column names.
 
-    Example: "3rd Party Score" -> "3rd_party_score", "Nationality_Code" -> "nationality_code"
+    Example: "3rd Party Score" -> "3rd_party_score", "Nationality_Code" -> "nationality_code".
+
+    Args:
+        df: Table with raw column names.
+
+    Returns:
+        A copy of df with normalised column names.
     """
     out = df.copy()
     out.columns = (
@@ -26,10 +32,17 @@ def normalize_column_names(df: pd.DataFrame) -> pd.DataFrame:
 def profile_columns(
     df: pd.DataFrame, near_zero_threshold: float = 99.0
 ) -> pd.DataFrame:
-    """One row per column: dtype, missingness, cardinality and dominance of the top value.
+    """Profile every column: dtype, missingness, cardinality and dominance of the top value.
 
-    - zero_variance: the column holds a single distinct value (useless as a feature).
-    - near_zero_variance: the most frequent value covers >= `near_zero_threshold`% of rows.
+    Args:
+        df: Table to profile.
+        near_zero_threshold: Percentage of rows the top value must cover to flag
+            the column as near-zero-variance.
+
+    Returns:
+        One row per column with dtype, n_missing, pct_missing, n_unique, top_value,
+        top_share_pct, zero_variance (a single distinct value, useless as a
+        feature) and near_zero_variance (top value covers >= near_zero_threshold%).
     """
     rows = []
     for col in df.columns:
@@ -57,10 +70,11 @@ def profile_columns(
 
 @dataclass
 class ValidationLog:
-    """Collects data checks so they can be printed as they run and summarised at the end.
+    """Collect data checks, printing each as it runs, to summarise at the end.
 
-    severity="error": the data cannot be trusted if this fails.
-    severity="warn":  a known quirk; it is documented and handled, not a blocker.
+    Attributes:
+        results: One dict per check with its name, status (PASS / WARN / FAIL)
+            and detail.
     """
 
     results: list = field(default_factory=list)
@@ -68,12 +82,22 @@ class ValidationLog:
     def check(
         self, name: str, passed: bool, detail: str = "", severity: str = "error"
     ) -> None:
+        """Record and print the result of one check.
+
+        Args:
+            name: What is being checked.
+            passed: Whether the check passed.
+            detail: Extra context printed next to the result.
+            severity: "error" if the data can't be trusted when this fails, "warn"
+                for a known quirk that is documented and handled, not a blocker.
+        """
         status = "PASS" if passed else ("FAIL" if severity == "error" else "WARN")
         icon = {"PASS": "✅", "WARN": "⚠️ ", "FAIL": "❌"}[status]
         self.results.append({"check": name, "status": status, "detail": detail})
         print(f"{icon} {name}" + (f"  —  {detail}" if detail else ""))
 
     def summarize(self) -> pd.DataFrame:
+        """Return all recorded checks as a table, one row per check."""
         return pd.DataFrame(self.results)
 
 
@@ -81,7 +105,16 @@ class ValidationLog:
 def calculate_pd30(
     loans: pd.DataFrame, amount_col: str = "amount", paid_col: str = "amount_paid"
 ) -> float:
-    """PD30 = overdue amount / (amount paid + overdue amount). Only meaningful on issued loans."""
+    """Calculate PD30 = overdue amount / (amount paid + overdue amount).
+
+    Args:
+        loans: Issued loans (PD30 is only meaningful on issued loans).
+        amount_col: Column with the loan amount.
+        paid_col: Column with the amount repaid.
+
+    Returns:
+        PD30 as a fraction (0.04 = 4%).
+    """
     overdue = (loans[amount_col] - loans[paid_col]).sum()
     paid = loans[paid_col].sum()
     return overdue / (paid + overdue)
@@ -90,7 +123,16 @@ def calculate_pd30(
 def calculate_approval_rate(
     sessions: pd.DataFrame, decision_col: str = "decision", amount_col: str = "amount"
 ) -> float:
-    """Approval rate = approved amount / (approved amount + rejected amount)."""
+    """Calculate approval rate = approved amount / (approved amount + rejected amount).
+
+    Args:
+        sessions: Checkout sessions, approved and rejected.
+        decision_col: Column with "approved" / "rejected".
+        amount_col: Column with the requested amount.
+
+    Returns:
+        Approval rate as a fraction (0.65 = 65%).
+    """
     approved = sessions.loc[sessions[decision_col] == "approved", amount_col].sum()
     rejected = sessions.loc[sessions[decision_col] == "rejected", amount_col].sum()
     return approved / (approved + rejected)
