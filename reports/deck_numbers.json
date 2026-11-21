@@ -1,0 +1,1606 @@
+{
+ "baseline": {
+  "pd30": 0.03996759908037213,
+  "approval_rate": 0.651898207414695,
+  "approval_rate_no_open_gate": 0.5349398727987276,
+  "approval_rate_no_repeats": 0.7147088454337418,
+  "n_sessions": 193167,
+  "n_loans": 140557,
+  "n_customers": 154067,
+  "issued_amount": 80373947.095,
+  "overdue_amount": 3212353.694,
+  "requested_amount": 123292173.80999999,
+  "pct_overdue_paid_zero": 0.991304347826087
+ },
+ "countries": [
+  {
+   "country": "3",
+   "pct_requested": 0.5740176807091045,
+   "pct_issued": 0.5909847686571427,
+   "pct_overdue": 0.5023180675944583,
+   "approval_rate": 0.6711673250570466,
+   "pd30": 0.03397117523360377,
+   "avg_ticket": 592.5916778531863,
+   "n_loans": 80156
+  },
+  {
+   "country": "1",
+   "pct_requested": 0.3894117703203793,
+   "pct_issued": 0.3748452560677368,
+   "pct_overdue": 0.48973318316049663,
+   "approval_rate": 0.6275130058021043,
+   "pd30": 0.052217439607602084,
+   "avg_ticket": 753.2324811240562,
+   "n_loans": 39998
+  },
+  {
+   "country": "2",
+   "pct_requested": 0.03657054897051621,
+   "pct_issued": 0.034169975275120584,
+   "pct_overdue": 0.007948749245044994,
+   "approval_rate": 0.6091061320193558,
+   "pd30": 0.009297414483284194,
+   "avg_ticket": 134.6064689016321,
+   "n_loans": 20403
+  }
+ ],
+ "profiles": {
+  "buyer_customer_scoring": [
+   {
+    "index": 0,
+    "bin": "[123, 454]",
+    "n_loans": 12691,
+    "pct_amount": 0.11253822342840608,
+    "pct_overdue": 0.681384629621672,
+    "pd30": 0.24199162619242848,
+    "lift": 6.054695097040974
+   },
+   {
+    "index": 1,
+    "bin": "(454, 481]",
+    "n_loans": 13061,
+    "pct_amount": 0.09613053986097757,
+    "pct_overdue": 0.07117394308946852,
+    "pd30": 0.02959154943354099,
+    "lift": 0.740388467519262
+   },
+   {
+    "index": 2,
+    "bin": "(481, 497]",
+    "n_loans": 12177,
+    "pct_amount": 0.09555116152156419,
+    "pct_overdue": 0.05724384688506221,
+    "pd30": 0.02394423140114354,
+    "lift": 0.5990910625627852
+   },
+   {
+    "index": 3,
+    "bin": "(497, 517]",
+    "n_loans": 12500,
+    "pct_amount": 0.0998283603331849,
+    "pct_overdue": 0.049044884532568535,
+    "pd30": 0.019635765582030024,
+    "lift": 0.49129209744482855
+   },
+   {
+    "index": 4,
+    "bin": "(517, 552]",
+    "n_loans": 12759,
+    "pct_amount": 0.09051315484607532,
+    "pct_overdue": 0.03562190776617514,
+    "pd30": 0.015729449829669874,
+    "lift": 0.3935550343676891
+   },
+   {
+    "index": 5,
+    "bin": "(552, 593]",
+    "n_loans": 12353,
+    "pct_amount": 0.07702331386914202,
+    "pct_overdue": 0.026760477577722177,
+    "pd30": 0.01388608182767613,
+    "lift": 0.3474334747942242
+   },
+   {
+    "index": 6,
+    "bin": "(593, 638]",
+    "n_loans": 12704,
+    "pct_amount": 0.07800303748414535,
+    "pct_overdue": 0.02166499290846769,
+    "pd30": 0.011100820924066472,
+    "lift": 0.2777455033449338
+   },
+   {
+    "index": 7,
+    "bin": "(638, 683]",
+    "n_loans": 12720,
+    "pct_amount": 0.07273464076724027,
+    "pct_overdue": 0.0029656292262566775,
+    "pd30": 0.00162960975246126,
+    "lift": 0.040773271098527214
+   },
+   {
+    "index": 8,
+    "bin": "(683, 732]",
+    "n_loans": 12352,
+    "pct_amount": 0.06511955760756208,
+    "pct_overdue": 6.78630128454342e-05,
+    "pd30": 4.165141455871141e-05,
+    "lift": 0.0010421295128324633
+   },
+   {
+    "index": 9,
+    "bin": "(732, 985]",
+    "n_loans": 12500,
+    "pct_amount": 0.0649293813060059,
+    "pct_overdue": 0.00019943943320956112,
+    "pd30": 0.00012276592117471902,
+    "lift": 0.0030716361252484813
+   },
+   {
+    "index": 10,
+    "bin": "488 (special)",
+    "n_loans": 14740,
+    "pct_amount": 0.1476286289756963,
+    "pct_overdue": 0.053872385946552,
+    "pd30": 0.014584907669699559,
+    "lift": 0.36491828394220777
+   }
+  ],
+  "merchant_category": [
+   {
+    "index": 0,
+    "bin": "Automotive",
+    "n_loans": 1535,
+    "pct_amount": 0.025278675086076414,
+    "pct_overdue": 0.04226060606388506,
+    "pd30": 0.06681738478395331,
+    "lift": 1.6717888069680664
+   },
+   {
+    "index": 1,
+    "bin": "Clinics",
+    "n_loans": 2223,
+    "pct_amount": 0.06767569600097913,
+    "pct_overdue": 0.03165120023673209,
+    "pd30": 0.01869241923209752,
+    "lift": 0.4676893199040636
+   },
+   {
+    "index": 2,
+    "bin": "Clothing",
+    "n_loans": 36338,
+    "pct_amount": 0.1733236596372983,
+    "pct_overdue": 0.09294834518306315,
+    "pd30": 0.02143343963100393,
+    "lift": 0.5362703821138403
+   },
+   {
+    "index": 3,
+    "bin": "Electronics",
+    "n_loans": 2769,
+    "pct_amount": 0.034191915630966435,
+    "pct_overdue": 0.06491050172633947,
+    "pd30": 0.07587515531754986,
+    "lift": 1.8984166440663615
+   },
+   {
+    "index": 4,
+    "bin": "Home Decor",
+    "n_loans": 3710,
+    "pct_amount": 0.05791639705709541,
+    "pct_overdue": 0.0431383008224872,
+    "pd30": 0.02976936411603715,
+    "lift": 0.7448374383503242
+   },
+   {
+    "index": 5,
+    "bin": "Luxury",
+    "n_loans": 6771,
+    "pct_amount": 0.046829069344463556,
+    "pct_overdue": 0.01814219589482104,
+    "pd30": 0.015483972287130377,
+    "lift": 0.38741312071293443
+   },
+   {
+    "index": 6,
+    "bin": "Marketplace",
+    "n_loans": 65874,
+    "pct_amount": 0.47155259084392737,
+    "pct_overdue": 0.5689354392742034,
+    "pd30": 0.04822152180063586,
+    "lift": 1.2065153501881773
+   },
+   {
+    "index": 7,
+    "bin": "Medical & Pharmacy",
+    "n_loans": 590,
+    "pct_amount": 0.0025403797297482967,
+    "pct_overdue": 0.0016652478243574132,
+    "pd30": 0.026199216059708312,
+    "lift": 0.6555113807818044
+   },
+   {
+    "index": 8,
+    "bin": "Perfumes & Oud",
+    "n_loans": 4916,
+    "pct_amount": 0.020154833096417312,
+    "pct_overdue": 0.029135898134385198,
+    "pd30": 0.05777730283902315,
+    "lift": 1.4456035430809069
+   },
+   {
+    "index": 9,
+    "bin": "Skincare, Hair & Makeup",
+    "n_loans": 10044,
+    "pct_amount": 0.02742174920680372,
+    "pct_overdue": 0.022551189844165397,
+    "pd30": 0.0328686878316768,
+    "lift": 0.822383345208705
+   },
+   {
+    "index": 10,
+    "bin": "Travel & Transport",
+    "n_loans": 5787,
+    "pct_amount": 0.07311503436622407,
+    "pct_overdue": 0.08466107499556055,
+    "pd30": 0.04627912620798825,
+    "lift": 1.157916093857028
+   }
+  ],
+  "amount": [
+   {
+    "index": 0,
+    "bin": "[31.53, 77.94]",
+    "n_loans": 14057,
+    "pct_amount": 0.010237066446761395,
+    "pct_overdue": 0.003794099953179066,
+    "pd30": 0.014812941440610931,
+    "lift": 0.370623749773488
+   },
+   {
+    "index": 1,
+    "bin": "(77.94, 113.292]",
+    "n_loans": 14055,
+    "pct_amount": 0.016952392538212943,
+    "pct_overdue": 0.008002276663374167,
+    "pd30": 0.018866468829754467,
+    "lift": 0.47204408730720293
+   },
+   {
+    "index": 2,
+    "bin": "(113.292, 152.5]",
+    "n_loans": 14058,
+    "pct_amount": 0.023092544214684495,
+    "pct_overdue": 0.010880041343293002,
+    "pd30": 0.018830715504707732,
+    "lift": 0.4711495295686999
+   },
+   {
+    "index": 3,
+    "bin": "(152.5, 201.85]",
+    "n_loans": 14054,
+    "pct_amount": 0.030879351440417153,
+    "pct_overdue": 0.019074180752401294,
+    "pd30": 0.02468799289938154,
+    "lift": 0.6177001738266955
+   },
+   {
+    "index": 4,
+    "bin": "(201.85, 269.74]",
+    "n_loans": 14055,
+    "pct_amount": 0.04082197962882067,
+    "pct_overdue": 0.0259181599944953,
+    "pd30": 0.025375707816717035,
+    "lift": 0.6349069846724645
+   },
+   {
+    "index": 5,
+    "bin": "(269.74, 368.95]",
+    "n_loans": 14056,
+    "pct_amount": 0.0553151196089084,
+    "pct_overdue": 0.04704585528121487,
+    "pd30": 0.03399269305692658,
+    "lift": 0.8505062560442918
+   },
+   {
+    "index": 6,
+    "bin": "(368.95, 514.66]",
+    "n_loans": 14055,
+    "pct_amount": 0.07582466958847568,
+    "pct_overdue": 0.07631401251296956,
+    "pd30": 0.04022553441889896,
+    "lift": 1.0064536110364832
+   },
+   {
+    "index": 7,
+    "bin": "(514.66, 773]",
+    "n_loans": 14068,
+    "pct_amount": 0.11047763537735211,
+    "pct_overdue": 0.0993324834049236,
+    "pd30": 0.035935606865817926,
+    "lift": 0.8991184782842186
+   },
+   {
+    "index": 8,
+    "bin": "(773, 1348]",
+    "n_loans": 14048,
+    "pct_amount": 0.17768038010028753,
+    "pct_overdue": 0.1549111733647098,
+    "pd30": 0.03484587137091972,
+    "lift": 0.8718530052517549
+   },
+   {
+    "index": 9,
+    "bin": "(1348, 20000]",
+    "n_loans": 14051,
+    "pct_amount": 0.4587188610560796,
+    "pct_overdue": 0.5547277167294392,
+    "pd30": 0.048332730269623654,
+    "lift": 1.2092978157739676
+   }
+  ],
+  "age": [
+   {
+    "index": 0,
+    "bin": "[18, 24]",
+    "n_loans": 25817,
+    "pct_amount": 0.16600002499852343,
+    "pct_overdue": 0.24593921941896849,
+    "pd30": 0.05921444963616384,
+    "lift": 1.481561339651341
+   },
+   {
+    "index": 1,
+    "bin": "(24, 28]",
+    "n_loans": 23804,
+    "pct_amount": 0.1576704203044963,
+    "pct_overdue": 0.16804783265562787,
+    "pd30": 0.042598151187360454,
+    "lift": 1.0658171160518914
+   },
+   {
+    "index": 2,
+    "bin": "(28, 32]",
+    "n_loans": 25032,
+    "pct_amount": 0.17403459626620943,
+    "pct_overdue": 0.15067323249741751,
+    "pd30": 0.03460258751879969,
+    "lift": 0.865765978316992
+   },
+   {
+    "index": 3,
+    "bin": "(32, 36]",
+    "n_loans": 22805,
+    "pct_amount": 0.16273496814260197,
+    "pct_overdue": 0.14950208966621967,
+    "pd30": 0.036717612997725906,
+    "lift": 0.9186844804935437
+   },
+   {
+    "index": 4,
+    "bin": "(36, 41]",
+    "n_loans": 20681,
+    "pct_amount": 0.15618505163324156,
+    "pct_overdue": 0.14360489253148848,
+    "pd30": 0.036748348901892505,
+    "lift": 0.9194535010220171
+   },
+   {
+    "index": 5,
+    "bin": "(41, 65]",
+    "n_loans": 22418,
+    "pct_amount": 0.18337493865492735,
+    "pct_overdue": 0.14223273323027796,
+    "pd30": 0.031000424046770485,
+    "lift": 0.7756388864998054
+   }
+  ],
+  "gender": [
+   {
+    "index": 0,
+    "bin": "F",
+    "n_loans": 69685,
+    "pct_amount": 0.44143137074086974,
+    "pct_overdue": 0.2959163904570964,
+    "pd30": 0.026792539993816714,
+    "lift": 0.6703565040256416
+   },
+   {
+    "index": 1,
+    "bin": "M",
+    "n_loans": 70872,
+    "pct_amount": 0.5585686292591302,
+    "pct_overdue": 0.7040836095429035,
+    "pd30": 0.0503797205056017,
+    "lift": 1.2605140580071248
+   }
+  ],
+  "third_party_score": [
+   {
+    "index": 0,
+    "bin": "7",
+    "n_loans": 74,
+    "pct_amount": 0.001952903716604513,
+    "pct_overdue": 0.04770103002238084,
+    "pd30": 0.9762363743001676,
+    "lift": 24.42569473180069
+   },
+   {
+    "index": 1,
+    "bin": "8",
+    "n_loans": 42,
+    "pct_amount": 0.0011678139918779612,
+    "pct_overdue": 0.027984798239343567,
+    "pd30": 0.9577597152921177,
+    "lift": 23.96340379030844
+   },
+   {
+    "index": 2,
+    "bin": "9",
+    "n_loans": 14,
+    "pct_amount": 0.00033432475287345476,
+    "pct_overdue": 0.00697992877990975,
+    "pd30": 0.834431171151055,
+    "lift": 20.877690688226494
+   },
+   {
+    "index": 3,
+    "bin": "10",
+    "n_loans": 418,
+    "pct_amount": 0.019482741318516305,
+    "pct_overdue": 0.023853811659383235,
+    "pd30": 0.04893457062096533,
+    "lift": 1.2243560220507923
+   },
+   {
+    "index": 4,
+    "bin": "11",
+    "n_loans": 563,
+    "pct_amount": 0.030621537313464946,
+    "pct_overdue": 0.0018354143290673396,
+    "pd30": 0.0023956048744253264,
+    "lift": 0.05993867356425207
+   },
+   {
+    "index": 5,
+    "bin": "12",
+    "n_loans": 552,
+    "pct_amount": 0.030562576665502755,
+    "pct_overdue": 0.0031299355418986435,
+    "pd30": 0.00409311067764824,
+    "lift": 0.10241072198050406
+   },
+   {
+    "index": 6,
+    "bin": "13",
+    "n_loans": 580,
+    "pct_amount": 0.03264651450921754,
+    "pct_overdue": 0.0019032773419127738,
+    "pd30": 0.0023300933310613716,
+    "lift": 0.05829955725826092
+   },
+   {
+    "index": 7,
+    "bin": "14",
+    "n_loans": 563,
+    "pct_amount": 0.03180347478740431,
+    "pct_overdue": 0.0006204173605548182,
+    "pd30": 0.0007796818585049168,
+    "lift": 0.0195078482682192
+   },
+   {
+    "index": 8,
+    "bin": "15",
+    "n_loans": 572,
+    "pct_amount": 0.03391255299155966,
+    "pct_overdue": 0.001883042957348768,
+    "pd30": 0.0022192580425650977,
+    "lift": 0.055526428748004605
+   },
+   {
+    "index": 9,
+    "bin": "missing",
+    "n_loans": 137179,
+    "pct_amount": 0.8175155599529786,
+    "pct_overdue": 0.8841083437682002,
+    "pd30": 0.043223260275769754,
+    "lift": 1.081457512342703
+   }
+  ]
+ },
+ "predictors": {
+  "buyer_customer_scoring": 0.7309,
+  "amount": 0.1795,
+  "merchant_category": 0.1662,
+  "nationality_code": 0.1554,
+  "gender": 0.1543,
+  "third_party_score": 0.1451,
+  "country_code": 0.1204,
+  "buyer_loans_days_overdue_max": 0.1062,
+  "is_default_score": 0.0854,
+  "age": 0.0798,
+  "session_customer_type": 0.0502,
+  "customer_profile_inconsistent": -0.0169
+ },
+ "score_curve": [
+  {
+   "label": 0,
+   "threshold": 215.0,
+   "pct_amount_removed": 0.02796190096167261,
+   "pct_overdue_removed": 0.4484634764799055,
+   "segment_pd30": 0.6425458105611728,
+   "pd30_after": 0.02273184573304162
+  },
+  {
+   "label": 2,
+   "threshold": 285.0,
+   "pct_amount_removed": 0.03866184933352353,
+   "pct_overdue_removed": 0.556519010010468,
+   "segment_pd30": 0.57668823313834,
+   "pd30_after": 0.018481726578623167
+  },
+  {
+   "label": 4,
+   "threshold": 330.0,
+   "pct_amount_removed": 0.04166860429488977,
+   "pct_overdue_removed": 0.5612717971685813,
+   "segment_pd30": 0.5396447752702676,
+   "pd30_after": 0.018341022646715565
+  },
+  {
+   "label": 6,
+   "threshold": 361.0,
+   "pct_amount_removed": 0.04637008877842669,
+   "pct_overdue_removed": 0.5674638565512415,
+   "segment_pd30": 0.4902797862459054,
+   "pd30_after": 0.01817131049878582
+  },
+  {
+   "label": 8,
+   "threshold": 379.0,
+   "pct_amount_removed": 0.05147237321942016,
+   "pct_overdue_removed": 0.5784261435336615,
+   "segment_pd30": 0.4502123782983588,
+   "pd30_after": 0.01780604211368802
+  },
+  {
+   "label": 10,
+   "threshold": 393.0,
+   "pct_amount_removed": 0.05659987410405166,
+   "pct_overdue_removed": 0.5881812086593634,
+   "segment_pd30": 0.41633161433212273,
+   "pd30_after": 0.01748855551595764
+  },
+  {
+   "label": 12,
+   "threshold": 403.0,
+   "pct_amount_removed": 0.061541733576388584,
+   "pct_overdue_removed": 0.600800035214217,
+   "segment_pd30": 0.39111451513132206,
+   "pd30_after": 0.017041948178586418
+  },
+  {
+   "label": 14,
+   "threshold": 412.0,
+   "pct_amount_removed": 0.06599087922938894,
+   "pct_overdue_removed": 0.6085920545662166,
+   "segment_pd30": 0.3694758642237218,
+   "pd30_after": 0.016788899540004506
+  },
+  {
+   "label": 16,
+   "threshold": 420.0,
+   "pct_amount_removed": 0.07166805315982983,
+   "pct_overdue_removed": 0.6132410928859676,
+   "segment_pd30": 0.34280673992725125,
+   "pd30_after": 0.016690937788270434
+  },
+  {
+   "label": 18,
+   "threshold": 425.0,
+   "pct_amount_removed": 0.07572924824316382,
+   "pct_overdue_removed": 0.622447347067652,
+   "segment_pd30": 0.3292931411174139,
+   "pd30_after": 0.016365226720660177
+  },
+  {
+   "label": 20,
+   "threshold": 430.0,
+   "pct_amount_removed": 0.08061658722802398,
+   "pct_overdue_removed": 0.6268313013467508,
+   "segment_pd30": 0.311508553643505,
+   "pd30_after": 0.016261187375650632
+  },
+  {
+   "label": 22,
+   "threshold": 436.0,
+   "pct_amount_removed": 0.08555937277626485,
+   "pct_overdue_removed": 0.6369675419546887,
+   "segment_pd30": 0.298258905995752,
+   "pd30_after": 0.015904999272016676
+  },
+  {
+   "label": 24,
+   "threshold": 439.0,
+   "pct_amount_removed": 0.09012945793499644,
+   "pct_overdue_removed": 0.640441570762251,
+   "segment_pd30": 0.284679677475529,
+   "pd30_after": 0.015831919762514173
+  },
+  {
+   "label": 26,
+   "threshold": 442.0,
+   "pct_amount_removed": 0.09400069465142043,
+   "pct_overdue_removed": 0.6493300331493835,
+   "segment_pd30": 0.27674395152557163,
+   "pd30_after": 0.015506522648866105
+  },
+  {
+   "label": 28,
+   "threshold": 446.0,
+   "pct_amount_removed": 0.09930597242929042,
+   "pct_overdue_removed": 0.6544224953650235,
+   "segment_pd30": 0.2640137594003373,
+   "pd30_after": 0.015371345758343388
+  },
+  {
+   "label": 30,
+   "threshold": 449.0,
+   "pct_amount_removed": 0.1043391391162702,
+   "pct_overdue_removed": 0.6643520898629311,
+   "segment_pd30": 0.25509078285010905,
+   "pd30_after": 0.015013573039111827
+  },
+  {
+   "label": 32,
+   "threshold": 452.0,
+   "pct_amount_removed": 0.11031257239253699,
+   "pct_overdue_removed": 0.6723787085019715,
+   "segment_pd30": 0.2441926853614831,
+   "pd30_after": 0.014752933157499804
+  },
+  {
+   "label": 34,
+   "threshold": 454.0,
+   "pct_amount_removed": 0.11367046148045166,
+   "pct_overdue_removed": 0.6788238143741525,
+   "segment_pd30": 0.23925066678363782,
+   "pd30_after": 0.014517499609589946
+  },
+  {
+   "label": 36,
+   "threshold": 456.0,
+   "pct_amount_removed": 0.11895900269266778,
+   "pct_overdue_removed": 0.6861497025708992,
+   "segment_pd30": 0.23108155165845617,
+   "pd30_after": 0.014271516926785221
+  },
+  {
+   "label": 38,
+   "threshold": 458.0,
+   "pct_amount_removed": 0.12260902283601943,
+   "pct_overdue_removed": 0.6885881938162932,
+   "segment_pd30": 0.22499913642020153,
+   "pd30_after": 0.014219542372233203
+  },
+  {
+   "label": 40,
+   "threshold": 461.0,
+   "pct_amount_removed": 0.13029097836119496,
+   "pct_overdue_removed": 0.6961587506871448,
+   "segment_pd30": 0.21406105008938342,
+   "pd30_after": 0.013996403951426829
+  },
+  {
+   "label": 42,
+   "threshold": 463.0,
+   "pct_amount_removed": 0.13858724212037415,
+   "pct_overdue_removed": 0.7022710874186471,
+   "segment_pd30": 0.20301365333701085,
+   "pd30_after": 0.013846927613227016
+  },
+  {
+   "label": 44,
+   "threshold": 465.0,
+   "pct_amount_removed": 0.14343698395921417,
+   "pct_overdue_removed": 0.7042292194524159,
+   "segment_pd30": 0.1966964881552069,
+   "pd30_after": 0.013833741585815872
+  },
+  {
+   "label": 46,
+   "threshold": 467.0,
+   "pct_amount_removed": 0.15029018558520746,
+   "pct_overdue_removed": 0.7115641658285697,
+   "segment_pd30": 0.18968245349192708,
+   "pd30_after": 0.013599479608961287
+  },
+  {
+   "label": 48,
+   "threshold": 468.0,
+   "pct_amount_removed": 0.1525599308361749,
+   "pct_overdue_removed": 0.7128437126009222,
+   "segment_pd30": 0.18719642498573574,
+   "pd30_after": 0.013575412825329144
+  },
+  {
+   "label": 50,
+   "threshold": 470.0,
+   "pct_amount_removed": 0.15951441497265867,
+   "pct_overdue_removed": 0.7152003867413043,
+   "segment_pd30": 0.17962695811827328,
+   "pd30_after": 0.013575406286476242
+  },
+  {
+   "label": 52,
+   "threshold": 471.0,
+   "pct_amount_removed": 0.16266274399717223,
+   "pct_overdue_removed": 0.7171960366246837,
+   "segment_pd30": 0.17664180621531153,
+   "pd30_after": 0.01353096550691382
+  },
+  {
+   "label": 54,
+   "threshold": 472.0,
+   "pct_amount_removed": 0.1675003988904225,
+   "pct_overdue_removed": 0.7214988763968787,
+   "segment_pd30": 0.17256929452941047,
+   "pd30_after": 0.013402525055196735
+  },
+  {
+   "label": 56,
+   "threshold": 474.0,
+   "pct_amount_removed": 0.17776087890585957,
+   "pct_overdue_removed": 0.729666577180718,
+   "segment_pd30": 0.1644492794453332,
+   "pd30_after": 0.013171805749376066
+  },
+  {
+   "label": 58,
+   "threshold": 476.0,
+   "pct_amount_removed": 0.18224069813751914,
+   "pct_overdue_removed": 0.7353304028502824,
+   "segment_pd30": 0.16165191818053443,
+   "pd30_after": 0.012966485350381108
+  },
+  {
+   "label": 60,
+   "threshold": 478.0,
+   "pct_amount_removed": 0.1879023816482284,
+   "pct_overdue_removed": 0.7411984978027331,
+   "segment_pd30": 0.1580323345757026,
+   "pd30_after": 0.01276739415769603
+  },
+  {
+   "label": 62,
+   "threshold": 479.0,
+   "pct_amount_removed": 0.19898625648334137,
+   "pct_overdue_removed": 0.7458766761566785,
+   "segment_pd30": 0.15017154720452724,
+   "pd30_after": 0.012710079578647653
+  },
+  {
+   "label": 64,
+   "threshold": 481.0,
+   "pct_amount_removed": 0.2089752103026211,
+   "pct_overdue_removed": 0.7522903563274018,
+   "segment_pd30": 0.14422296968835766,
+   "pd30_after": 0.012545747162906205
+  },
+  {
+   "label": 66,
+   "threshold": 482.0,
+   "pct_amount_removed": 0.2138158080014986,
+   "pct_overdue_removed": 0.7542057944090419,
+   "segment_pd30": 0.14131679010241188,
+   "pd30_after": 0.012525383838194563
+  },
+  {
+   "label": 68,
+   "threshold": 483.0,
+   "pct_amount_removed": 0.21604391388186228,
+   "pct_overdue_removed": 0.7553431273200225,
+   "segment_pd30": 0.14007026678103268,
+   "pd30_after": 0.012502860749395979
+  },
+  {
+   "label": 70,
+   "threshold": 484.0,
+   "pct_amount_removed": 0.22097715455235872,
+   "pct_overdue_removed": 0.7591365389955737,
+   "segment_pd30": 0.13763098838209087,
+   "pd30_after": 0.012386951547973365
+  },
+  {
+   "label": 72,
+   "threshold": 486.0,
+   "pct_amount_removed": 0.2259674284897931,
+   "pct_overdue_removed": 0.7625678947510772,
+   "segment_pd30": 0.13519990415295116,
+   "pd30_after": 0.012289208631310356
+  }
+ ],
+ "residual_leaves": [
+  {
+   "rule": "buyer_customer_scoring <= 460.5 and amount <= 797.31",
+   "n_loans": 7377,
+   "pct_amount": 0.03928983226532749,
+   "pct_overdue": 0.20840679664808395,
+   "pd30": 0.09791643004403616,
+   "lift": 5.304344270056832,
+   "pct_amount_test": 0.037340332813936075,
+   "pd30_test": 0.08418749980143896
+  },
+  {
+   "rule": "buyer_customer_scoring <= 460.5 and amount > 797.31",
+   "n_loans": 1683,
+   "pct_amount": 0.051914215085158706,
+   "pct_overdue": 0.09974406132115034,
+   "pd30": 0.035467013728526446,
+   "lift": 1.9213246537106032,
+   "pct_amount_test": 0.04996090973665602,
+   "pd30_test": 0.03544279691640528
+  },
+  {
+   "rule": "buyer_customer_scoring > 460.5 and amount <= 857.565",
+   "n_loans": 73437,
+   "pct_amount": 0.3694658713340394,
+   "pct_overdue": 0.4960235132867393,
+   "pd30": 0.02478288171885631,
+   "lift": 1.342542171745756,
+   "pct_amount_test": 0.3661621652992686,
+   "pd30_test": 0.023869266893409305
+  },
+  {
+   "rule": "buyer_customer_scoring > 460.5 and amount > 857.565",
+   "n_loans": 14826,
+   "pct_amount": 0.5393300813154744,
+   "pct_overdue": 0.19582562874402634,
+   "pd30": 0.006702529795646889,
+   "lift": 0.363090499729572,
+   "pct_amount_test": 0.5465365921501394,
+   "pd30_test": 0.0067093207812555745
+  }
+ ],
+ "fraud": {
+  "categories": [
+   {
+    "segment": "Automotive",
+    "n_loans": 46,
+    "n_customers": 46,
+    "overdue": 8901.904,
+    "pct_amount": 0.0048321515476805015,
+    "pct_overdue": 0.3486267864965701,
+    "pd30": 0.670783542703647,
+    "lift": 72.14732051686494
+   },
+   {
+    "segment": "Luxury",
+    "n_loans": 4771,
+    "n_customers": 3947,
+    "overdue": 6423.1,
+    "pct_amount": 0.32177053367079556,
+    "pct_overdue": 0.2515489621485605,
+    "pd30": 0.007268393837230359,
+    "lift": 0.7817650649326424
+   },
+   {
+    "segment": "Skincare, Hair & Makeup",
+    "n_loans": 6188,
+    "n_customers": 5311,
+    "overdue": 3376.498,
+    "pct_amount": 0.2202833251386245,
+    "pct_overdue": 0.13223436776582806,
+    "pd30": 0.0055811656432925745,
+    "lift": 0.6002922267612079
+   },
+   {
+    "segment": "Clothing",
+    "n_loans": 6330,
+    "n_customers": 5509,
+    "overdue": 2211.68,
+    "pct_amount": 0.26130715757093675,
+    "pct_overdue": 0.08661640152025163,
+    "pd30": 0.003081846641593545,
+    "lift": 0.33147351310779904
+   },
+   {
+    "segment": "Travel & Transport",
+    "n_loans": 847,
+    "n_customers": 753,
+    "overdue": 1236.197,
+    "pct_amount": 0.05788966130139398,
+    "pct_overdue": 0.048413394211699025,
+    "pd30": 0.007775471170669276,
+    "lift": 0.8363046720837047
+   },
+   {
+    "segment": "Marketplace",
+    "n_loans": 1085,
+    "n_customers": 1034,
+    "overdue": 1110.5,
+    "pct_amount": 0.06697727601760078,
+    "pct_overdue": 0.04349070113589644,
+    "pd30": 0.006037138245556741,
+    "lift": 0.6493351733872789
+   },
+   {
+    "segment": "Electronics",
+    "n_loans": 350,
+    "n_customers": 337,
+    "overdue": 898.6999999999999,
+    "pct_amount": 0.031104049368102044,
+    "pct_overdue": 0.0351959415676093,
+    "pd30": 0.010520535542201734,
+    "lift": 1.1315549673639467
+   },
+   {
+    "segment": "Medical & Pharmacy",
+    "n_loans": 238,
+    "n_customers": 228,
+    "overdue": 760.035,
+    "pct_amount": 0.009365210012583912,
+    "pct_overdue": 0.029765380493310265,
+    "pd30": 0.029549906443861303,
+    "lift": 3.1782929003529987
+   },
+   {
+    "segment": "Home Decor",
+    "n_loans": 197,
+    "n_customers": 187,
+    "overdue": 476.0,
+    "pct_amount": 0.014358815430642172,
+    "pct_overdue": 0.018641669284724632,
+    "pd30": 0.012070586660688176,
+    "lift": 1.298273480481037
+   },
+   {
+    "segment": "Perfumes & Oud",
+    "n_loans": 348,
+    "n_customers": 333,
+    "overdue": 139.57999999999998,
+    "pct_amount": 0.011791397658277854,
+    "pct_overdue": 0.005466395375550134,
+    "pd30": 0.0043102052028852,
+    "lift": 0.463591809382545
+   }
+  ],
+  "merchants": [
+   {
+    "segment": "1dc4207b-40c4-48e9-9d01-9f863b6718f9",
+    "n_loans": 40,
+    "n_customers": 40,
+    "overdue": 8901.904,
+    "pct_amount": 0.004453470667343509,
+    "pct_overdue": 0.3486267864965701,
+    "pd30": 0.7278206091716524,
+    "lift": 78.28204394675527
+   },
+   {
+    "segment": "dd42982d-0674-4957-b0ca-55e76e33275c",
+    "n_loans": 6068,
+    "n_customers": 5215,
+    "overdue": 3376.498,
+    "pct_amount": 0.21666306273524039,
+    "pct_overdue": 0.13223436776582806,
+    "pd30": 0.005674422352075288,
+    "lift": 0.6103226184308898
+   },
+   {
+    "segment": "3ebdefff-866b-4fce-97bd-86e379bd9592",
+    "n_loans": 2430,
+    "n_customers": 2106,
+    "overdue": 1921.3,
+    "pct_amount": 0.15893308242229495,
+    "pct_overdue": 0.07524419999315428,
+    "pd30": 0.004401704819017273,
+    "lift": 0.4734332138177866
+   },
+   {
+    "segment": "149e3c58-8a49-46f7-9a0a-660e170c0f3d",
+    "n_loans": 5592,
+    "n_customers": 4907,
+    "overdue": 1641.43,
+    "pct_amount": 0.23590309583216781,
+    "pct_overdue": 0.06428360339080999,
+    "pd30": 0.002533545832008175,
+    "lift": 0.27250004144305195
+   },
+   {
+    "segment": "6b8632b4-af9c-4c3a-8c38-7788d5b24aea",
+    "n_loans": 104,
+    "n_customers": 100,
+    "overdue": 1205.0,
+    "pct_amount": 0.01444452729909283,
+    "pct_overdue": 0.04719162077330501,
+    "pd30": 0.030375522118673764,
+    "lift": 3.267093467037084
+   },
+   {
+    "segment": "d96b421f-cc82-42df-ad1b-c156680f5434",
+    "n_loans": 17,
+    "n_customers": 16,
+    "overdue": 1123.0,
+    "pct_amount": 0.0013064490371626257,
+    "pct_overdue": 0.04398024077047429,
+    "pd30": 0.31298773690078036,
+    "lift": 33.663954367475
+   },
+   {
+    "segment": "16c69044-35ba-499e-b4db-3d5192115b6c",
+    "n_loans": 47,
+    "n_customers": 46,
+    "overdue": 765.0,
+    "pct_amount": 0.008373580966451757,
+    "pct_overdue": 0.02995982563616459,
+    "pd30": 0.033265208505457236,
+    "lift": 3.577898841152526
+   },
+   {
+    "segment": "550a2fac-c79b-4f41-9a9b-64d558904aad",
+    "n_loans": 234,
+    "n_customers": 224,
+    "overdue": 760.035,
+    "pct_amount": 0.009270412351818781,
+    "pct_overdue": 0.029765380493310265,
+    "pd30": 0.029852078763753512,
+    "lift": 3.210793583250968
+   }
+  ],
+  "ring": {
+   "sessions": 45,
+   "loans": 40,
+   "pd30": 0.7278206091716524,
+   "profile_loans": 32,
+   "profile_overdue_loans": 32,
+   "profile_age_min": 20,
+   "profile_age_max": 24,
+   "profile_median_score": 491.0,
+   "profile_pct_new": 0.65625
+  }
+ },
+ "open_gate": {
+  "populations": {
+   "open_gate": {
+    "sessions": 3309,
+    "amount": 14379229.36,
+    "pct_of_requested": 0.11662726769794149
+   },
+   "pool": {
+    "sessions": 8436,
+    "amount": 9049670.955,
+    "pct_of_requested": 0.07340020599317229
+   },
+   "pool_first_attempts": {
+    "sessions": 6067,
+    "amount": 6608526.762,
+    "pct_of_requested": 0.053600537307291723
+   }
+  },
+  "open_gate_pd30": 0.025890468861677573,
+  "score_correlation": 0.10062042210008944,
+  "cells": [
+   {
+    "i": 0,
+    "third_party_band": "7\u20139",
+    "internal_band": "\u2264 300",
+    "og_loans": 99,
+    "og_amount": 219751.47,
+    "og_pd30": 0.9986359590677596,
+    "pool_sessions": 3,
+    "pool_amount": 2450.3,
+    "pool_pct_of_requested": 1.987392974168861e-05,
+    "thin_sample": false
+   },
+   {
+    "i": 1,
+    "third_party_band": "7\u20139",
+    "internal_band": "301\u2013460",
+    "og_loans": 7,
+    "og_amount": 15143.0,
+    "og_pd30": 0.7025688436901538,
+    "pool_sessions": 1810,
+    "pool_amount": 1624978.934,
+    "pool_pct_of_requested": 0.013179903344912888,
+    "thin_sample": true
+   },
+   {
+    "i": 2,
+    "third_party_band": "7\u20139",
+    "internal_band": "461\u2013550",
+    "og_loans": 18,
+    "og_amount": 33942.33,
+    "og_pd30": 0.8936431293903512,
+    "pool_sessions": 3884,
+    "pool_amount": 3627425.998,
+    "pool_pct_of_requested": 0.029421380821706193,
+    "thin_sample": true
+   },
+   {
+    "i": 3,
+    "third_party_band": "7\u20139",
+    "internal_band": "> 550",
+    "og_loans": 6,
+    "og_amount": 8858.6,
+    "og_pd30": 0.5789402388639289,
+    "pool_sessions": 74,
+    "pool_amount": 84137.4,
+    "pool_pct_of_requested": 0.0006824228773000657,
+    "thin_sample": true
+   },
+   {
+    "i": 4,
+    "third_party_band": "10",
+    "internal_band": "\u2264 300",
+    "og_loans": 17,
+    "og_amount": 54670.99,
+    "og_pd30": 0.2518977615002033,
+    "pool_sessions": 0,
+    "pool_amount": 0.0,
+    "pool_pct_of_requested": 0.0,
+    "thin_sample": true
+   },
+   {
+    "i": 5,
+    "third_party_band": "10",
+    "internal_band": "301\u2013460",
+    "og_loans": 31,
+    "og_amount": 116094.43,
+    "og_pd30": 0.28885106718728887,
+    "pool_sessions": 2,
+    "pool_amount": 10396.939999999999,
+    "pool_pct_of_requested": 8.432765583338854e-05,
+    "thin_sample": false
+   },
+   {
+    "i": 6,
+    "third_party_band": "10",
+    "internal_band": "461\u2013550",
+    "og_loans": 212,
+    "og_amount": 790076.77,
+    "og_pd30": 0.03410729314317139,
+    "pool_sessions": 3,
+    "pool_amount": 15737.0,
+    "pool_pct_of_requested": 0.00012763989403132418,
+    "thin_sample": false
+   },
+   {
+    "i": 7,
+    "third_party_band": "10",
+    "internal_band": "> 550",
+    "og_loans": 158,
+    "og_amount": 605062.63,
+    "og_pd30": 0.003923560772543497,
+    "pool_sessions": 1,
+    "pool_amount": 5618.0,
+    "pool_pct_of_requested": 4.556655809035898e-05,
+    "thin_sample": false
+   },
+   {
+    "i": 8,
+    "third_party_band": "11\u201315",
+    "internal_band": "\u2264 300",
+    "og_loans": 5,
+    "og_amount": 9967.0,
+    "og_pd30": 1.0,
+    "pool_sessions": 0,
+    "pool_amount": 0.0,
+    "pool_pct_of_requested": 0.0,
+    "thin_sample": true
+   },
+   {
+    "i": 9,
+    "third_party_band": "11\u201315",
+    "internal_band": "301\u2013460",
+    "og_loans": 185,
+    "og_amount": 782341.4,
+    "og_pd30": 0.015580742627195747,
+    "pool_sessions": 103,
+    "pool_amount": 433900.71,
+    "pool_pct_of_requested": 0.003519288342410645,
+    "thin_sample": false
+   },
+   {
+    "i": 10,
+    "third_party_band": "11\u201315",
+    "internal_band": "461\u2013550",
+    "og_loans": 1640,
+    "og_amount": 7598791.78,
+    "og_pd30": 0.00104621895561402,
+    "pool_sessions": 174,
+    "pool_amount": 753087.41,
+    "pool_pct_of_requested": 0.006108152583638837,
+    "thin_sample": false
+   },
+   {
+    "i": 11,
+    "third_party_band": "11\u201315",
+    "internal_band": "> 550",
+    "og_loans": 931,
+    "og_amount": 4144528.96,
+    "og_pd30": 0.0,
+    "pool_sessions": 13,
+    "pool_amount": 50794.07,
+    "pool_pct_of_requested": 0.0004119812996263368,
+    "thin_sample": false
+   }
+  ]
+ },
+ "waterfall_c": [
+  {
+   "rule": "Baseline",
+   "action": "",
+   "n_loans": null,
+   "pct_amount": null,
+   "segment_pd30": null,
+   "pd30_after": 0.03996759908037213,
+   "approval_rate_after": 0.651898207414695
+  },
+  {
+   "rule": "R1",
+   "action": "reject",
+   "n_loans": 1775,
+   "pct_amount": 0.038569715586269225,
+   "segment_pd30": 0.5846630181594694,
+   "pd30_after": 0.018116043397543396,
+   "approval_rate_after": 0.6267546789635114
+  },
+  {
+   "rule": "T1",
+   "action": "reject",
+   "n_loans": 31,
+   "pct_amount": 0.0007209292574808068,
+   "segment_pd30": 0.7955955006848863,
+   "pd30_after": 0.017532612326699306,
+   "approval_rate_after": 0.6262847064728868
+  },
+  {
+   "rule": "T2",
+   "action": "reject",
+   "n_loans": 31,
+   "pct_amount": 0.001444428626390331,
+   "segment_pd30": 0.28885106718728887,
+   "pd30_after": 0.017124070189662846,
+   "approval_rate_after": 0.6253430860406046
+  },
+  {
+   "rule": "F1",
+   "action": "reject",
+   "n_loans": 40,
+   "pct_amount": 0.0001521749825916024,
+   "segment_pd30": 0.7278206091716524,
+   "pd30_after": 0.017011309481109002,
+   "approval_rate_after": 0.6252438834422398
+  },
+  {
+   "rule": "S1",
+   "action": "approve",
+   "n_loans": 187,
+   "pct_amount": 0.010001766854249824,
+   "segment_pd30": 0.0009801125454168532,
+   "pd30_after": 0.016845859174565433,
+   "approval_rate_after": 0.631764017325505
+  },
+  {
+   "rule": "S2",
+   "action": "approve",
+   "n_loans": 4,
+   "pct_amount": 0.00026569554901613733,
+   "segment_pd30": 0.026166660576644234,
+   "pd30_after": 0.01684841389500449,
+   "approval_rate_after": 0.6319372237776265
+  },
+  {
+   "rule": "S3",
+   "action": "approve",
+   "n_loans": 103,
+   "pct_amount": 0.005398524343804344,
+   "segment_pd30": 0.015580742627195747,
+   "pd30_after": 0.016841393271830884,
+   "approval_rate_after": 0.6354565121200373
+  }
+ ],
+ "waterfall_a": [
+  {
+   "rule": "Baseline",
+   "action": "",
+   "n_loans": null,
+   "pct_amount": null,
+   "segment_pd30": null,
+   "pd30_after": 0.03996759908037213,
+   "approval_rate_after": 0.651898207414695
+  },
+  {
+   "rule": "R1",
+   "action": "reject",
+   "n_loans": 1775,
+   "pct_amount": 0.038569715586269225,
+   "segment_pd30": 0.5846630181594694,
+   "pd30_after": 0.018116043397543396,
+   "approval_rate_after": 0.6267546789635114
+  },
+  {
+   "rule": "R2",
+   "action": "reject",
+   "n_loans": 10420,
+   "pct_amount": 0.037646079660908306,
+   "segment_pd30": 0.09309102547443708,
+   "pd30_after": 0.015060660838153198,
+   "approval_rate_after": 0.6022132671163747
+  },
+  {
+   "rule": "F1",
+   "action": "reject",
+   "n_loans": 37,
+   "pct_amount": 0.0001405455923005519,
+   "segment_pd30": 0.7495618882236901,
+   "pd30_after": 0.014948895971881931,
+   "approval_rate_after": 0.6021216456966938
+  }
+ ],
+ "options": {
+  "all": [
+   {
+    "option": "Baseline (today)",
+    "pd30_after": 0.03996759908037213,
+    "approval_rate_after": 0.651898207414695
+   },
+   {
+    "option": "A",
+    "pd30_after": 0.014948895971881931,
+    "approval_rate_after": 0.6021216456966938
+   },
+   {
+    "option": "B",
+    "pd30_after": 0.017011309481109002,
+    "approval_rate_after": 0.6252438834422398
+   },
+   {
+    "option": "C",
+    "pd30_after": 0.016841393271830884,
+    "approval_rate_after": 0.6354565121200373
+   },
+   {
+    "option": "D",
+    "pd30_after": 0.013793943234577047,
+    "approval_rate_after": 0.6109288862249804
+   }
+  ],
+  "train": [
+   {
+    "option": "Baseline (today)",
+    "pd30_after": 0.04006302243222746,
+    "approval_rate_after": 0.6521331073090051
+   },
+   {
+    "option": "A",
+    "pd30_after": 0.015114698920426717,
+    "approval_rate_after": 0.601746998857011
+   },
+   {
+    "option": "B",
+    "pd30_after": 0.01730641885906735,
+    "approval_rate_after": 0.6251423035713579
+   },
+   {
+    "option": "C",
+    "pd30_after": 0.017122947218894558,
+    "approval_rate_after": 0.6359251873629932
+   },
+   {
+    "option": "D",
+    "pd30_after": 0.013897856966675356,
+    "approval_rate_after": 0.610997446407426
+   }
+  ],
+  "test": [
+   {
+    "option": "Baseline (today)",
+    "pd30_after": 0.03974665415098241,
+    "approval_rate_after": 0.6513549649988165
+   },
+   {
+    "option": "A",
+    "pd30_after": 0.014566240163493196,
+    "approval_rate_after": 0.6029880745850003
+   },
+   {
+    "option": "B",
+    "pd30_after": 0.016329190469877495,
+    "approval_rate_after": 0.6254788026388808
+   },
+   {
+    "option": "C",
+    "pd30_after": 0.01618866253866683,
+    "approval_rate_after": 0.6343726279744376
+   },
+   {
+    "option": "D",
+    "pd30_after": 0.013553537259878607,
+    "approval_rate_after": 0.6107703301760123
+   }
+  ]
+ },
+ "swap_in_cell_check": {
+  "train": [
+   {
+    "i": 0,
+    "third_party_band": "7\u20139",
+    "internal_band": "\u2264 300",
+    "og_loans": 71,
+    "og_pd30": 0.9980905849434899
+   },
+   {
+    "i": 1,
+    "third_party_band": "7\u20139",
+    "internal_band": "301\u2013460",
+    "og_loans": 4,
+    "og_pd30": 0.8540647921760391
+   },
+   {
+    "i": 2,
+    "third_party_band": "7\u20139",
+    "internal_band": "461\u2013550",
+    "og_loans": 16,
+    "og_pd30": 0.878054259436354
+   },
+   {
+    "i": 3,
+    "third_party_band": "7\u20139",
+    "internal_band": "> 550",
+    "og_loans": 4,
+    "og_pd30": 0.7354307674658713
+   },
+   {
+    "i": 4,
+    "third_party_band": "10",
+    "internal_band": "\u2264 300",
+    "og_loans": 13,
+    "og_pd30": 0.226124889873467
+   },
+   {
+    "i": 5,
+    "third_party_band": "10",
+    "internal_band": "301\u2013460",
+    "og_loans": 25,
+    "og_pd30": 0.2460622941640443
+   },
+   {
+    "i": 6,
+    "third_party_band": "10",
+    "internal_band": "461\u2013550",
+    "og_loans": 150,
+    "og_pd30": 0.031091791961010976
+   },
+   {
+    "i": 7,
+    "third_party_band": "10",
+    "internal_band": "> 550",
+    "og_loans": 115,
+    "og_pd30": 0.005378260247443469
+   },
+   {
+    "i": 8,
+    "third_party_band": "11\u201315",
+    "internal_band": "\u2264 300",
+    "og_loans": 2,
+    "og_pd30": 1.0
+   },
+   {
+    "i": 9,
+    "third_party_band": "11\u201315",
+    "internal_band": "301\u2013460",
+    "og_loans": 128,
+    "og_pd30": 0.022028359652124442
+   },
+   {
+    "i": 10,
+    "third_party_band": "11\u201315",
+    "internal_band": "461\u2013550",
+    "og_loans": 1141,
+    "og_pd30": 0.0
+   },
+   {
+    "i": 11,
+    "third_party_band": "11\u201315",
+    "internal_band": "> 550",
+    "og_loans": 645,
+    "og_pd30": 0.0
+   }
+  ],
+  "test": [
+   {
+    "i": 0,
+    "third_party_band": "7\u20139",
+    "internal_band": "\u2264 300",
+    "og_loans": 28,
+    "og_pd30": 1.0
+   },
+   {
+    "i": 1,
+    "third_party_band": "7\u20139",
+    "internal_band": "301\u2013460",
+    "og_loans": 3,
+    "og_pd30": 0.5872775904174904
+   },
+   {
+    "i": 2,
+    "third_party_band": "7\u20139",
+    "internal_band": "461\u2013550",
+    "og_loans": 2,
+    "og_pd30": 1.0
+   },
+   {
+    "i": 3,
+    "third_party_band": "7\u20139",
+    "internal_band": "> 550",
+    "og_loans": 2,
+    "og_pd30": 0.0
+   },
+   {
+    "i": 4,
+    "third_party_band": "10",
+    "internal_band": "\u2264 300",
+    "og_loans": 4,
+    "og_pd30": 0.33641202254226676
+   },
+   {
+    "i": 5,
+    "third_party_band": "10",
+    "internal_band": "301\u2013460",
+    "og_loans": 6,
+    "og_pd30": 0.433177640500226
+   },
+   {
+    "i": 6,
+    "third_party_band": "10",
+    "internal_band": "461\u2013550",
+    "og_loans": 62,
+    "og_pd30": 0.04159519581880772
+   },
+   {
+    "i": 7,
+    "third_party_band": "10",
+    "internal_band": "> 550",
+    "og_loans": 43,
+    "og_pd30": 0.0
+   },
+   {
+    "i": 8,
+    "third_party_band": "11\u201315",
+    "internal_band": "\u2264 300",
+    "og_loans": 3,
+    "og_pd30": 1.0
+   },
+   {
+    "i": 9,
+    "third_party_band": "11\u201315",
+    "internal_band": "301\u2013460",
+    "og_loans": 57,
+    "og_pd30": 0.0
+   },
+   {
+    "i": 10,
+    "third_party_band": "11\u201315",
+    "internal_band": "461\u2013550",
+    "og_loans": 499,
+    "og_pd30": 0.0034136642677166074
+   },
+   {
+    "i": 11,
+    "third_party_band": "11\u201315",
+    "internal_band": "> 550",
+    "og_loans": 286,
+    "og_pd30": 0.0
+   }
+  ]
+ },
+ "impact_c": {
+  "issued_before": 80373947.095,
+  "issued_after": 78346814.741,
+  "overdue_before": 3212353.694,
+  "overdue_after": 1319469.518648458,
+  "overdue_avoided": 1892884.1753515422,
+  "volume_given_up": 2027132.3540000021
+ }
+}
